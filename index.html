@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" type="image/png" href="assets/logo.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaids</title>
+    <meta name="description" content="A premium black and white portfolio website.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-text">KAIDS.</div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">KAIDS.</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span class="reveal-text">Designing</span>
+                    <span class="reveal-text">Digital</span>
+                    <span class="reveal-text">Experiences.</span>
+                </h1>
+                <p class="hero-subtitle reveal-text-delay">Minimalist. Bold. Timeless.</p>
+                <a href="#work" class="btn btn-primary reveal-text-delay">View Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Kaids</h2>
+                    <span class="section-number">01</span>
+                </div>
+                <div class="about-content">
+                    <div class="profile-container">
+                        <img src="assets/profile.jpg" alt="Kaids Profile" class="profile-image">
+                    </div>
+                    <div class="about-text-container">
+                        <p class="about-text">
+                            I am Kaids, a creative developer passionate about crafting digital experiences that merge
+                            art with
+                            technology.
+                            With a focus on minimalism and functionality, I build websites that leave a lasting
+                            impression.
+                        </p>
+                        <div class="skills-grid">
+                            <div class="skill-item">Frontend Development</div>
+                            <div class="skill-item">UI/UX Design</div>
+                            <div class="skill-item">Motion Graphics</div>
+                            <div class="skill-item">Software Development</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected Work</h2>
+                    <span class="section-number">02</span>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <!-- Placeholder for project image -->
+                            <div class="placeholder-img">
+                                <a href="pages/alpha.html"><img src="assets/img1.jpg" alt="Project 1"></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Project Alpha</h3>
+                            <p class="project-category">Web Design / Development</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img">
+                                <a href="pages/beta.html"><img src="assets/img2.jpg" alt="Project 2"></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Project Beta</h3>
+                            <p class="project-category">Branding / Identity</p>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img">
+                                <a href="pages/gamma.html"><img src="assets/img3.jpg" alt="Project 3"></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Project Gamma</h3>
+                            <p class="project-category">eCommerce</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <span class="section-number">03</span>
+                </div>
+                <div class="contact-content">
+                    <p class="contact-text">Have a project in mind? Let's create something amazing together.</p>
+                    <a href="mailto:asayyigriem@gmail.com" class="email-link">asayyigriem@gmail.com</a>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/kaids.77" class="social-link">Instagram</a>
+                        <a href="https://www.facebook.com/kaids.07" class="social-link">Facebook</a>
+                        <a href="https://github.com/" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Kaids. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
